@@ -1,0 +1,15 @@
+category,category_label,highlight,transactions,fraud_cases,fraud_rate,fraud_dollars
+shopping_net,Shopping (Online),High Risk,97543,1713,1.76,1711723.71
+misc_net,Misc (Online),High Risk,63287,915,1.45,729266.76
+grocery_pos,Grocery (In-Store),High Risk,123638,1743,1.41,543797.9
+shopping_pos,Shopping (In-Store),Other,116672,843,0.72,739245.09
+gas_transport,Gas & Transport,Other,131659,618,0.47,7594.11
+misc_pos,Misc (In-Store),Other,79655,250,0.31,54571.02
+grocery_net,Grocery (Online),Other,45452,134,0.29,1629.82
+travel,Travel,Other,40507,116,0.29,1051.49
+entertainment,Entertainment,Other,94014,233,0.25,117323.79
+personal_care,Personal Care,Other,90758,220,0.24,5757.52
+kids_pets,Kids & Pets,Other,113035,239,0.21,4331.08
+food_dining,Food & Dining,Other,91461,151,0.17,18131.62
+home,Home,Other,123115,198,0.16,50971.66
+health_fitness,Health & Fitness,Other,85879,133,0.15,2693.04

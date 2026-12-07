@@ -1,0 +1,19 @@
+# Large dataset (354 MB) - download from Kaggle instead of committing
+credit_card_transactions.csv
+*.csv
+!flourish_data/
+!flourish_data/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
